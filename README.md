@@ -1,6 +1,6 @@
-# Retail Pulse — End-to-End Data Engineering Project
+# Retail Pulse – End-to-End Data Engineering & Analytics Project Using Databricks
 
-An end-to-end retail data engineering project built using **Databricks**, **PySpark**, **Delta Lake**, and **GitHub Actions**. It simulates incoming retail orders, processes them through a Medallion Architecture, applies data quality checks, and prepares business-ready datasets for reporting.
+An End-to-End Data Engineering & Analytics Project Using **Databricks**, **PySpark**, **Delta Lake**, and **GitHub Actions**. It simulates incoming retail orders, processes them through a Medallion Architecture, applies data quality checks, and prepares business-ready datasets for reporting.
 
 ## Project Overview
 
